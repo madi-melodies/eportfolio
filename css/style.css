@@ -86,3 +86,8 @@ img {
 #resume img {
     margin: 16px 0px;
 }
+
+.alt-color {
+    background-color: #e1d5c4;
+    padding: 20px 0px;
+}
