@@ -1,11 +1,62 @@
 html {
-    font-size: 16px;
+    font-family: 'Differently', sans-serif, 'Times New Roman', Times, serif;
+    font-size: 24px;
+    font-weight: 300;
+
+    color: #111111;
+    text-align: center;
 }
 
-.navbar {
-    font-size: 1rem;
+body {
+    margin: 0px;
+    background-color: #eee8e0;
 }
 
-.navbar a {
-    color: red;
+/* Semantic elements */
+nav {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 64px;
+
+    background-color: rgb(217, 173, 92);
+
+    margin: 0px;
+    padding: 12px 0px;
+}
+
+nav a {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: rgb(124, 98, 72);
+}
+
+/* Formatting */
+h1 {
+    font-size: 3rem;
+    font-weight: 800;
+
+
+}
+
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 50px;
+}
+
+figcaption {
+    max-width: 300px;
+    font-weight: 100;
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+img {
+    max-width: 300px;
+    border: 2px solid black;
+    border-radius: 5px;
+    box-shadow: 10px 10px rgba(50, 50, 100, .5);
 }
