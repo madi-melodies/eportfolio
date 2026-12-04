@@ -8,14 +8,14 @@ html {
 }
 
 body {
-    margin: 0px 0px 50px;
+    margin: 0px;
     background-color: #eee8e0;
 }
 
 /* Semantic elements */
 nav {
     background-color: rgb(233, 185, 102);
-    box-shadow: 0px 0px 20px rgba(50, 50, 100, .5);
+    box-shadow: 0px 0px 15px rgba(50, 50, 100, .5);
     position: sticky;
     top: 0;
 
@@ -33,14 +33,24 @@ nav a {
     font-size: 1.2rem;
     font-weight: 500;
     text-decoration: none;
-    color: rgb(124, 98, 72);
+
+    
+    
 }
 
 nav a:hover {
     background-color: rgb(230, 214, 187);
 }
 
-/* Formatting */
+a {
+    color: rgb(124, 98, 72);
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(96, 78, 52);
+}
+
 h1 {
     font-size: 2.5rem;
     font-weight: 800;
