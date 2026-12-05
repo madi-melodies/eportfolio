@@ -56,6 +56,11 @@ h1 {
     font-weight: 800;
 }
 
+p {
+    max-width: 500px;
+    margin-inline: auto;
+}
+
 figure {
     display: flex;
     flex-direction: column;
@@ -70,7 +75,7 @@ figcaption {
     font-style: italic;
 }
 
-img {
+img, .shadow {
     border: 2px solid black;
     border-radius: 5px;
     box-shadow: 10px 10px rgba(50, 50, 100, .5);
@@ -88,6 +93,7 @@ img {
 }
 
 .alt-color {
-    background-color: #e1d5c4;
+    background-color: #e4d6c2;
     padding: 20px 0px;
 }
+
